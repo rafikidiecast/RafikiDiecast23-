@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="RafikiDiecast23 — diecast culture, custom keychains and unique creations.">
+  <title>RafikiDiecast23 | Car Culture • Collect • Customize</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">CAR CULTURE • COLLECT • CUSTOMIZE • BUILT FOR THE COMMUNITY</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="RafikiDiecast23 home">
+      <span class="brand-mark">R</span>
+      <span>RAFIKI<span class="red">DIECAST23</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">SHOP</a>
+      <a href="#about">OUR STORY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <button class="cart-button" id="cart-open" aria-label="Open shopping cart">
+      BAG <span id="cart-count">0</span>
+    </button>
+    <button class="menu-button" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO RAFIKIDIECAST23</p>
+        <h1>BUILT FOR<br><span>CAR CULTURE.</span></h1>
+        <p class="hero-copy">Collect. Customize. Create.<br>Small details. Big car energy.</p>
+        <a class="button button-light" href="#shop">EXPLORE THE SHOP <span>↗</span></a>
+      </div>
+      <div class="hero-index">01 / THE COLLECTION</div>
+    </section>
+
+    <section class="ticker" aria-label="Brand message">
+      <div>RAFIKIDIECAST23 <b>✦</b> COLLECT <b>✦</b> CUSTOMIZE <b>✦</b> CAR CULTURE <b>✦</b> COMMUNITY <b>✦</b></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div>
+        <p class="eyebrow red">MORE THAN A DIECAST SHOP</p>
+        <h2>YOUR GARAGE.<br>YOUR STYLE.</h2>
+      </div>
+      <p class="intro-copy">A growing home for collectors, custom creations and people who live for car culture. Explore the current drop and check back as the collection grows.</p>
+    </section>
+
+    <section class="shop section-wrap" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow red">THE FIRST DROP</p>
+          <h2>FEATURED PRODUCTS</h2>
+        </div>
+        <span class="small-note">A SMALL COLLECTION. MADE WITH PURPOSE.</span>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card">
+          <div class="product-image image-placeholder">
+            <span class="image-label">ADD YOUR PRODUCT PHOTO</span>
+            <span class="product-stamp">R23</span>
+          </div>
+          <div class="product-info">
+            <div><p class="product-type">CUSTOM ACCESSORIES</p><h3>Rafiki Custom Beaded Keychain</h3></div>
+            <p class="price" data-price="$0.00">SET PRICE</p>
+          </div>
+          <button class="add-button" data-product="keychain">ADD TO BAG <span>＋</span></button>
+        </article>
+      </div>
+      <p class="shop-note">Product photo and price are placeholders. Update them in <strong>script.js</strong> before publishing.</p>
+    </section>
+
+    <section class="feature">
+      <div class="feature-inner">
+        <p class="eyebrow">THE RAFIKI WAY</p>
+        <h2>COLLECT.<br>CUSTOMIZE.<br><span>MAKE IT YOURS.</span></h2>
+        <a href="#contact" class="text-link">GET IN TOUCH ↗</a>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div>
+        <p class="eyebrow red">LET'S CONNECT</p>
+        <h2>HAVE A QUESTION<br>OR CUSTOM IDEA?</h2>
+      </div>
+      <div class="contact-copy">
+        <p>Want to ask about a product or a custom project? Send a message and let's talk cars.</p>
+        <a class="button button-outline" href="mailto:ADD-YOUR-EMAIL-HERE">EMAIL RAFIKI <span>↗</span></a>
+        <p class="small-note">Replace the email link with your business contact before launch.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#"><span class="brand-mark">R</span><span>RAFIKI<span class="red">DIECAST23</span></span></a>
+    <p>CAR CULTURE • EVENTS • COMMUNITY</p>
+    <span>© <span id="year"></span> RAFIKIDIECAST23</span>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="cart-head"><h2 id="cart-title">YOUR BAG</h2><button id="cart-close" aria-label="Close cart">✕</button></div>
+      <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is empty.</p></div>
+      <div class="cart-bottom">
+        <div class="cart-total"><span>SUBTOTAL</span><strong id="cart-total">$0.00</strong></div>
+        <button class="button button-light checkout-button" id="order-button">HOW TO ORDER</button>
+        <p class="cart-disclaimer">Demo cart only. Online payments are not connected yet.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
